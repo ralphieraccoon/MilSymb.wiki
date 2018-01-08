@@ -1,6 +1,4 @@
-# Introduction
-
-Welcome to the MilSymb wiki!
+Stuff goes here.
 
 # Contents
 * [Issue Reporting Guide](#)
