@@ -3,4 +3,4 @@
 # V2.0
 * Control Measures
 # Extensions
-* Wehrmacht WWII Symbololgy
+* Wehrmacht WWII Symbology
